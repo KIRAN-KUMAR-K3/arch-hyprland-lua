@@ -3,6 +3,7 @@
 ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=wayland&logoColor=black)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
 A clean, lightweight **Hyprland** configuration written in **Lua** for **Arch Linux**. Built for speed, Vim-style keyboard navigation, smooth spring animations, and minimal visual clutter.
 
@@ -114,6 +115,12 @@ Main modifier: `SUPER` | Secondary modifier: `SUPER + SHIFT`
 - **Default Programs:** Edit the `MY PROGRAMS` block near the top of `hyprland.lua` to swap your browser, file manager, or launcher.
 - **Monitors:** Adjust `hl.monitor(...)` to set a fixed resolution, refresh rate, or scaling factor.
 - **Modular Config:** Split sections (colors, binds, rules) into separate `.lua` files inside `~/.config/hypr/` and load them using `require("filename")`.
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
