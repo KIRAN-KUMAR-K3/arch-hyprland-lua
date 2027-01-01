@@ -1,0 +1,47 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font Propo", sans-serif;
+    font-size: 17px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #000000;
+    color: #ffffff;
+}
+
+tooltip {
+    background: rgba(43, 48, 59, 0.9);
+    border: 1px solid rgba(100, 114, 125, 0.5);
+}
+
+tooltip label {
+    color: #ffffff;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    background: transparent;
+    color: #ffffff;
+    border-bottom: 3px solid transparent;
+}
+
+#workspaces button.active {
+    background: #64727d;
+    border-bottom: 3px solid #ffffff;
+}
+
+#submap, #clock, #battery {
+    padding: 0 10px;
+}
+
+#battery.charging {
+    color: #ffffff;
+    background-color: #26a65b;
+}
+
+#battery.warning:not(.charging) {
+    background: #f53c3c;
+    color: #ffffff;
+}
