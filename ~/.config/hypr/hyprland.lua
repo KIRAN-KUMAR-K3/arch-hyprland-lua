@@ -38,7 +38,7 @@ local terminal    = [[
 local fileManager = "nemo"
 local browser = "chromium"
 local music = "spotify"
-local notion = browser .. "--app = http://notion.so"
+local notion = browser .. " --app=https://notion.so"
 local launcher = "rofi -show drun -show-icons"
 local runner = "rofi -show run"
 
